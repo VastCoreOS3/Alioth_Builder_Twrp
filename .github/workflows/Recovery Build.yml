@@ -13,7 +13,7 @@ on:
       MANIFEST_URL:
         description: 'TWRP Manifest'
         required: true
-        default: 'https://github.com/VastCore/TWRP-Manifest'
+        default: 'https://github.com/VastCoreOS3/Alioth_Manifest_Twrp'
       MANIFEST_BRANCH:
         description: 'TWRP Manifest Branch'
         required: true
